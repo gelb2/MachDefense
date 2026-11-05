@@ -1,5 +1,7 @@
 # 현행 작업 — Web·PWA
 
+2026-11-06 문서 후속: [GitHub·개발자의 변 작성 계획](docs/editorial/github-publication-plan-20261106.md)을 등록했다. 공개 안내에는 웹 미구현 문구가 남아 있다. HeavyMach 1 원격 main의 원고를 기준으로 개인적 배경을 이어 쓰고 MachDefense 경험·기능을 구분한다. 후속 인터뷰 5개와 [원고 전문](docs/editorial/github-manuscripts-20261106.md)을 작성했다. 문서 브랜치는 `docs/github-manuscripts-20261106`이며 `feat/web-pwa`의 구현 커밋에서 분기했다. README·개발자의 변 본문 교체와 main 병합·게임 배포는 남았다.
+
 ## 2026-11-06 Web·PWA 구현과 검사
 
 `feat/web-pwa`에서 일반·치트 웹판, 5슬롯 공용 복원 코드, IndexedDB 저장과 오프라인·업데이트를 구현했다. 네이티브/Wasm 각각 37개 검사, 160조건의 게임 상태 대조, Chrome·WebKit 복원·재실행·음향·GPU·저장 실패 검사가 통과했다. 아이폰 Stage 36 저장 복사본을 웹에서 복원했고 아이폰 원본 바이트는 유지했다. Apple·Android 실행기와 기존 계산·음향·자원 파일은 변경하지 않았다. 공용 복원 연결 4파일은 추가 변경했다. [파일별 변경·검사·남은 범위](docs/evidence/web-pwa-20261106.md).
@@ -236,3 +238,7 @@ MD-AUDIO-BACKEND-01을 모듈화 단계에 포함한다. 원본 IPA는 Apple Ope
 ## 2026-11-05 생산 HUD·Base Upgrade 후속
 
 생산 HUD 7개 제한 원본 대조·세로 스크롤·순서 편집 연구를 MD-PRODUCTION-HUD-01로 등록했다. Base Upgrade 6종의 단계별 비율과 원본 자료형·주기는 [증거](docs/evidence/base-upgrade-rates-20261105.md)에 정리했다. 현재 강화 표·연산에서 차이를 발견하지 못했고, 10단계 × 61분 가속 검사에서 생산 감소가 없었다. 실제 포팅판 영상 대조는 남았다. 게임 코드는 이번 조사에서 변경하지 않았다.
+
+## 2026-11-06 GitHub 원고 보고서 게시
+
+`docs/github-manuscripts-20261106`에서 인터뷰 원문·전체 원고 12절·문서 구성 계획을 작성했다. 오디오 세션 메인 스레드 호출을 트러블슈팅에도 보강했다. 기존 통합 보고서 게시와 Safari 운영 본문 확인을 마쳤다. [게시 기록](docs/report-site.md#github-원고-전문--2026-11-06), [원고](docs/editorial/github-manuscripts-20261106.md). 제품 코드 변경·README 교체·main 병합은 하지 않았다. 다음 작업은 사용자 원고 피드백 반영과 문서별 배치다.

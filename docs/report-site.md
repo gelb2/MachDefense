@@ -66,3 +66,15 @@ MachDefense 보고는 기존 HeavyMach 통합 보고 사이트의 한 페이지�
 - 배포: `appgdep_6aecf43711488191b93f78be356b8ee4`, `succeeded`.
 - 기존 소유자 전용 접근을 유지했다. 보고서 게시이며 게임 공개 배포는 아니다.
 - 로컬 Safari에서 새 본문·표·링크를 확인했다. USTAR 포장 전후 파일 내용 SHA가 같고 확장 크기는 268,342,784바이트다.
+
+## GitHub 원고 전문 — 2026-11-06
+
+[원고 보고서](https://heavymach-dev-report-20261025.hiphopxy.chatgpt.site/machdefense.html#github-manuscripts-20261106)에 README·개발자의 변·추가 기능·복원 과정·기술 구조·트러블슈팅·조작·설치·검사·릴리스·크레딧·Sass 전달 원고를 올렸다. 인터뷰 원문과 Markdown 다운로드를 연결했다. 오디오 컨텍스트 반복 연결, AVAudioSession 메인 스레드 호출, 효과음 재개 검사 누락을 각각 설명했다.
+
+- 원고: [전문](editorial/github-manuscripts-20261106.md), [인터뷰 원문](editorial/developer-interview-20261106.md), [문서 구성](editorial/github-publication-plan-20261106.md).
+- 소스 커밋: `2bf33daec81e3e8e58a831b18829c2e8120f384a`.
+- 배포: `appgdep_6aed01363bec8191af21137b0d183141`, `succeeded`.
+- 버전: `appgprj_6addbf55aea081918d3d182d7e496e88~appgver_b83a694ead9c81919720240ec7f82d48`.
+- 기존 소유자 전용 접근을 유지했다. Safari에서 운영 페이지의 새 오디오 원고와 본문을 확인했다.
+- JSON 공백만 압축하고 값 일치를 검사했다. macOS 부가 메타데이터를 제외한 USTAR의 파일 내용 SHA가 원본 묶음과 일치한다. 확장 크기 268,359,680바이트.
+- 제품 README·RESTORATION 교체와 main 병합은 아직 하지 않았다. 문서 브랜치는 `docs/github-manuscripts-20261106`이다.

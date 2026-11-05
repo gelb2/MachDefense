@@ -6,10 +6,9 @@
 
 ## 빌드
 
-저장소 루트에서 실행한다. Emscripten 6.0.13으로 검사했다. 먼저 Git LFS 자원을 받는다. 원본 IPA는 필요하지 않다.
+저장소 루트에서 실행한다. Emscripten 6.0.13으로 검사했다. 소스와 자원은 저장소에 포함돼 있다. 원본 IPA는 필요하지 않다.
 
 ```sh
-git lfs pull
 # 설치한 Emscripten SDK의 emsdk_env.sh를 먼저 source 한다.
 emcmake cmake -S Web -B build/web-normal -DMD_WEB_CHEAT=OFF -DCMAKE_BUILD_TYPE=Release
 cmake --build build/web-normal -j6
