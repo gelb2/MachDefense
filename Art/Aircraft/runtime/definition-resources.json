@@ -1,12 +1,13 @@
 {
   "source": "Art/Aircraft/runtime/assembly.json",
-  "sourceSHA256": "c135ea12072b7b1971ae51cb6c71c9ad6361f52c5d208b84036dd0a6c4f97f52",
-  "parts": 152,
+  "sourceSHA256": "5abbfdc4193a6d977da645f18db52925aaa8060a2c777dc2ad905939b6e580ac",
+  "parts": 153,
   "machines": 44,
   "persistedLevelVariants": 40,
   "runtimeVariantGeneration": false,
   "visualLevelVariationImplemented": true,
   "visualLevelVariationScope": [
+    "AircraftLight_01",
     "AircraftLight_02",
     "AircraftLight_03",
     "AircraftLight_04",
@@ -32,15 +33,15 @@
       "path": "Resources/RawData/Level10Parts.mcb",
       "retainedNodes": 44,
       "retainedNodeSHA256": "3fefe3b71a62b0e4202991ed60c6e07720a89f5cc6d6046f62a715c41d498ab2",
-      "addedNodes": 152,
-      "sha256": "9d999bf6eb47a9d5ee69cefef9bd679c1b8a55eecdd06dd681f84f90e80fe603"
+      "addedNodes": 153,
+      "sha256": "1b32b6aad7a307f98287d8f406381354385f3fd7baa321c89e5da885f803d24e"
     },
     {
       "path": "Resources/RawData/Level10Machines.mcb",
       "retainedNodes": 33,
       "retainedNodeSHA256": "7e8c94c527093ea53716892f3dc4643e35013f3942c75296fc1c4ee54902fee5",
       "addedNodes": 44,
-      "sha256": "11961a3dc21f2598a28edf830a85427d5c7a145199b7d2f8a9866efe060a16d7"
+      "sha256": "488756a431e02ff5604b6b1a4389a3da5b339c10c9d6ef48d946a9b57b4de97b"
     }
   ]
 }

@@ -53,7 +53,15 @@
           7.0,
           -1.0
         ]
-      ]
+      ],
+      "texture": {
+        "image": "ALightGun_01",
+        "grid": [
+          1,
+          1
+        ],
+        "firstTile": 0
+      }
     },
     {
       "name": "ALightMissile",
@@ -72,7 +80,15 @@
           6.5,
           -1.0
         ]
-      ]
+      ],
+      "texture": {
+        "image": "ALightMissile_01",
+        "grid": [
+          1,
+          1
+        ],
+        "firstTile": 0
+      }
     },
     {
       "name": "AHeavyBody",
@@ -687,6 +703,26 @@
         ]
       ],
       "preparedImage": "Art/Aircraft/upgrades-20261109/cheyenne/rgba/ADuctCover_10.png"
+    },
+    {
+      "name": "ALightCover_01",
+      "type": 0,
+      "tileCount": 7,
+      "sockets": [
+        [
+          -1,
+          -1
+        ]
+      ],
+      "preparedImage": "Art/Aircraft/upgrades-20261109/scout/rgba/ALightCover_01.png",
+      "texture": {
+        "image": "ALightCover_01",
+        "grid": [
+          7,
+          1
+        ],
+        "firstTile": 0
+      }
     }
   ],
   "machines": [
@@ -698,6 +734,12 @@
           "parentSocket": 0,
           "zOrder": 1,
           "children": [
+            {
+              "name": "ALightCover_01",
+              "parentSocket": 0,
+              "zOrder": 2,
+              "children": []
+            },
             {
               "name": "ALightGun",
               "parentSocket": 2,
@@ -895,6 +937,12 @@
           "zOrder": 1,
           "children": [
             {
+              "name": "ALightCover_01",
+              "parentSocket": 0,
+              "zOrder": 2,
+              "children": []
+            },
+            {
               "name": "ALightGun_01",
               "parentSocket": 2,
               "zOrder": 2,
@@ -914,7 +962,11 @@
             }
           ]
         }
-      ]
+      ],
+      "weaponImages": {
+        "ALightGun": "ALightGun_01",
+        "ALightMissile": "ALightMissile_01"
+      }
     },
     {
       "name": "AircraftLight_02",

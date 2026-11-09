@@ -503,11 +503,14 @@ Turret_b_08	BODY	0	Turret_b_08
 Turret_b_09	BODY	0	Turret_b_09
 Turret_b_10	BODY	0	Turret_b_10
 // Aircraft persisted level aliases 2026-11-09
+ALightGun	WPON	0	ALightGun_01
+ALightMissile	WPON	0	ALightMissile_01
 AHeavyBody	WPON	0	AHeavyBody
 AHeavyRocket	WPON	7	AHeavyBody
 AHeavyAirStrike	WPON	14	AHeavyBody
-ALightGun_01	WPON	0	ALightGun
-ALightMissile_01	WPON	0	ALightMissile
+ALightCover_01	WPON	0	ALightCover_01
+ALightGun_01	WPON	0	ALightGun_01
+ALightMissile_01	WPON	0	ALightMissile_01
 ALightGun_02	WPON	0	ALightGun_02
 ALightMissile_02	WPON	0	ALightMissile_02
 ALightGun_03	WPON	0	ALightGun_03

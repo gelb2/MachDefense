@@ -54,9 +54,10 @@ Base10.png	1	1
 BaseWpn10.png	1	1
 Base10_Rader.png	1	1
 // Aircraft persisted level aliases 2026-11-09
+ALightGun_01.png	1	1
+ALightMissile_01.png	1	1
 AHeavyBody.png	21	1
-ALightGun.png	1	1
-ALightMissile.png	1	1
+ALightCover_01.png	7	1
 ALightGun_02.png	1	1
 ALightMissile_02.png	1	1
 ALightGun_03.png	1	1

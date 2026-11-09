@@ -9,8 +9,8 @@ actual=audit()
 assert actual['unusedAuthoredParts']==[]
 assert actual['levelOnlyAuthoredParts']==sorted([f'{prefix}_{lv:02}'for prefix in ('ALightCover','ADuctCover') for lv in range(2,11)])
 scout=next(a for a in actual['aircraft']if a['model']=='AircraftLight')
-assert scout['nodeCount']==4 and scout['distinctLevelImageSequences']==10
-assert [x['nodeCount']for x in scout['levels']]==[4]+[5]*9
+assert scout['nodeCount']==5 and scout['distinctLevelImageSequences']==10
+assert [x['nodeCount']for x in scout['levels']]==[5]*10
 print('AircraftAuditTests: level-only cover references counted across all 44 aircraft; orphan fixture remains unused')
 
 cheyenne=next(a for a in actual["aircraft"]if a["model"]=="AircraftDuct")

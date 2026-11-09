@@ -11,7 +11,7 @@ int main(int argc,char**argv){
  auto persisted=BattleModels::parse(parts,machines);
  auto isLevel=[](const Chunk& c){auto n=c.text(0,24);return n.size()>3&&n[n.size()-3]=='_'&&n[n.size()-2]>='0'&&n[n.size()-2]<='9'&&n.back()>='0'&&n.back()<='9';};
  std::erase_if(parts.children,isLevel);std::erase_if(machines.children,isLevel);
- std::function<void(Chunk&)> stripCovers=[&](Chunk& c){std::erase_if(c.children,[](const Chunk& n){return n.type==4&&n.text(0,24).starts_with("ADuctCover_");});for(auto& n:c.children)stripCovers(n);};
+ std::function<void(Chunk&)> stripCovers=[&](Chunk& c){std::erase_if(c.children,[](const Chunk& n){return n.type==4&&(n.text(0,24).starts_with("ADuctCover_")||n.text(0,24).starts_with("ALightCover_"));});for(auto& n:c.children)stripCovers(n);};
  stripCovers(machines);
  auto legacy=BattleModels::parse(parts,machines);
  legacy.configureTiles(DataTable::load(r.root/"Tables/PartsList.tsv"),DataTable::load(r.root/"Tables/TileList.tsv"));
@@ -22,7 +22,7 @@ int main(int argc,char**argv){
   for(float scale:{.5f,1.f})for(float angle:{0.f,.7f,1.57f}){
    auto a=actual.pose(name,scale,angle,angle+.1f,angle+.2f),b=legacy.pose(name,scale,angle,angle+.1f,angle+.2f);
    const bool cheyenneUpgrade=std::string_view(base)=="AircraftDuct";
-   const bool scoutUpgrade=std::string_view(base)=="AircraftLight"&&level>1;
+   const bool scoutUpgrade=std::string_view(base)=="AircraftLight";
    auto covers=std::count_if(a.begin(),a.end(),[](const auto& p){return p.definition->name.starts_with("ALightCover_");});assert(covers==(scoutUpgrade?1:0));
    for(const auto& p:a)if(scoutUpgrade&&p.definition->type==4)assert(p.definition->image==p.definition->name+".png");
    for(const auto& p:a)if(p.definition->name.starts_with("ALightCover_")){
