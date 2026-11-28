@@ -28,7 +28,7 @@ Both shots show Stage 11 at 61.6 seconds, at the same screen size. The enemy jet
 
 ## When the raids appear
 
-Raids appear in Stages 11 through 80. The first comes 60 seconds into battle. Further raids come 20 to 45 seconds apart. Each raid’s aircraft count was drawn in advance from one, two, or three with equal odds and stored in the schedule. When two or three jets arrive, they come one at a time, 1.5 seconds apart. In Stage 11, the second raid sends one jet each at 81, 82.5, and 84 seconds. Retrying a stage uses the same schedule. [Raid schedule by stage](../../../Resources/Tables/EnemyAirRaidSchedule.tsv)
+The F-15 schedule applies to Stages 11 through 80. The first sortie is scheduled 60 seconds into battle. Later waves are scheduled 20 to 45 seconds apart. Each raid’s aircraft count was drawn in advance from one, two, or three with equal odds and stored in the schedule. When two or three jets arrive, they come one at a time, 1.5 seconds apart. In Stage 11, the second wave schedules one jet each at 81, 82.5, and 84 seconds. An F-15 launches at each scheduled time only if an allied mech is alive. Retrying a stage uses the same schedule. [Raid schedule by stage](../../../Resources/Tables/EnemyAirRaidSchedule.tsv)
 
 Each jet targets the lead allied mech’s position at launch. The jet skips its turn if no allied mech is alive. Once the reticle appears, the cluster bombs fall at that marked spot even if the mech moves. Pausing stops the battle clock. The end of the battle cancels any remaining raids. [Combat code](../../../Sources/Core/Simulation/WorldCombat.cpp) · [Flight and scheduling code](../../../Sources/Core/Simulation/SpecialAttack.cpp)
 

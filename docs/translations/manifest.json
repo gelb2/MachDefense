@@ -5,9 +5,9 @@
     {
       "ko": "README.md",
       "en": "README.en.md",
-      "ko_sha256": "9888ceb18dae55d2d56f44807e11e6157d27af327c7e84ee1a791fa208b1d140",
-      "en_sha256": "c33658e9474e96273d88efe670644d8483ad585d806ad4298432cf2b3d734686",
-      "review": "2026-11-11 Sass source refresh: matched v0.7 versus later hotfix/platform coverage, unfinished helicopter hold, known test failures, completed writing tasks, current author sources and source-guide links in both languages. 2026-11-22: reviewed the full bilingual trilogy reflection and retained the existing Korean author edit from public main. 2026-11-23: checked both languages of the links to the other developer statements. 2026-11-27: checked v0.8 release and enemy raid wording in both languages. 2026-11-27: checked the v0.8.1 hotfix and download links in both languages. Compared the raid section with the author’s restored-game README and linked the design essay in both languages. Matched the before-and-after gameplay captures and their version labels in both languages. Matched the v0.8.2 release and current download references in both languages. 2026-11-27: matched Crossfire behavior, completion status, and current v0.8.3 references in both languages. 2026-11-28: matched the v0.8.4 source and PWA scope, and checked the updated enemy raid references and damage figures. 2026-11-29: matched the v0.8.6 release updates, download links or beam-width description in both languages."
+      "ko_sha256": "99ac357274855620c59a5da4234dd99e45e8709d27ea9955aae59a1d3d42638f",
+      "en_sha256": "b7b0e566504a0b3295e74d753e6f12f37bfa49b50f1c5fca11a688a094a1a1a6",
+      "review": "2026-11-11 Sass source refresh: matched v0.7 versus later hotfix/platform coverage, unfinished helicopter hold, known test failures, completed writing tasks, current author sources and source-guide links in both languages. 2026-11-22: reviewed the full bilingual trilogy reflection and retained the existing Korean author edit from public main. 2026-11-23: checked both languages of the links to the other developer statements. 2026-11-27: checked v0.8 release and enemy raid wording in both languages. 2026-11-27: checked the v0.8.1 hotfix and download links in both languages. Compared the raid section with the author’s restored-game README and linked the design essay in both languages. Matched the before-and-after gameplay captures and their version labels in both languages. Matched the v0.8.2 release and current download references in both languages. 2026-11-27: matched Crossfire behavior, completion status, and current v0.8.3 references in both languages. 2026-11-28: matched the v0.8.4 source and PWA scope, and checked the updated enemy raid references and damage figures. 2026-11-29: matched the v0.8.6 release updates, download links or beam-width description in both languages. 2026-11-29: added Tauri Mac to the five-slot transfer summary in both languages."
     },
     {
       "ko": "CHANGELOG.md",
@@ -61,16 +61,16 @@
     {
       "ko": "docs/public/features.md",
       "en": "docs/en/public/features.md",
-      "ko_sha256": "e20f29e031307977a20def05acdb272a350f555f7159fa1e136c5bb7fe606f41",
-      "en_sha256": "dd41fac721ca0e5b4036e3ab4f02342de6b4c865fb50f2020a55978e039214a7",
-      "review": "2026-11-10 gameplay publication: matched original/additional feature distinction, four helicopter names and unfinished status, supplied Stage 55 image and existing video captions, full-image links and original clip times in both languages. 2026-11-27: checked v0.8 release and enemy raid wording in both languages. Rewrote the raid summary in both languages and checked warning and wave timing against the schedule. 2026-11-27: matched Crossfire behavior, completion status, and current v0.8.3 references in both languages. 2026-11-29: matched both jets, eligibility, independent counts, and arrival timing in both languages."
+      "ko_sha256": "dcf2c377b7581b69879f3fd6105ecb59d41ca5d8bf347da6c79ad283018c81ac",
+      "en_sha256": "69f6a68eb53ce63755a4623e2e2d58ab0569881ad78e3d3ac515e6e226f7507d",
+      "review": "2026-11-10 gameplay publication: matched original/additional feature distinction, four helicopter names and unfinished status, supplied Stage 55 image and existing video captions, full-image links and original clip times in both languages. 2026-11-27: checked v0.8 release and enemy raid wording in both languages. Rewrote the raid summary in both languages and checked warning and wave timing against the schedule. 2026-11-27: matched Crossfire behavior, completion status, and current v0.8.3 references in both languages. 2026-11-29: matched both jets, eligibility, independent counts, and arrival timing in both languages. 2026-11-29: matched live targets at each scheduled time and Tauri Mac recovery in both languages."
     },
     {
       "ko": "docs/public/gameplay.md",
       "en": "docs/en/public/gameplay.md",
-      "ko_sha256": "00e3967488bc19245b2f4c47dfd34efe76784ba9fb28b02498306f23282d45c9",
-      "en_sha256": "8accc34cedde58f92927c6a1adc0088faa7ce4b92fe7f8959c34731fec24d798",
-      "review": "paragraphs, author voice, figures, status, commands, links"
+      "ko_sha256": "7c37cecd256f191385473bec1ce3837f361ccd790ccca76135f97cc06971b496",
+      "en_sha256": "4cb68e93b1c9c2d4a0b1ce00407acd7aa1f45c58c0c97568ec1742f2020bbf7e",
+      "review": "paragraphs, author voice, figures, status, commands, links 2026-11-29: matched the five-slot MD1 transfer instructions including Tauri Mac in both languages."
     },
     {
       "ko": "docs/public/quick-play.md",
@@ -173,9 +173,9 @@
     {
       "ko": "docs/public/implementation-status.md",
       "en": "docs/en/public/implementation-status.md",
-      "ko_sha256": "c65e443e512e6178b9da8b21577c2b67f416c7c203e23d0f43f8ac4dad6b765a",
-      "en_sha256": "1c285253a348bdf61180cebc577d0b003e3abdbefbadd99e4ed526ea2de6d9bd",
-      "review": "2026-11-11 Sass source refresh: matched v0.7 versus later hotfix/platform coverage, unfinished helicopter hold, known test failures, completed writing tasks, current author sources and source-guide links in both languages. 2026-11-27: matched Crossfire behavior, completion status, and current v0.8.3 references in both languages. 2026-11-29: matched current v0.8.6 platform distribution and past validation scope in both languages."
+      "ko_sha256": "1adab6a07a760d80e831a427d96919673e871d5960dd85063bf0b3fdb9a8b978",
+      "en_sha256": "74b79f4427f6730248934cbddc9411e3fd709eb2372de48a5e1851ae55553c1e",
+      "review": "2026-11-11 Sass source refresh: matched v0.7 versus later hotfix/platform coverage, unfinished helicopter hold, known test failures, completed writing tasks, current author sources and source-guide links in both languages. 2026-11-27: matched Crossfire behavior, completion status, and current v0.8.3 references in both languages. 2026-11-29: matched current v0.8.6 platform distribution and past validation scope in both languages. 2026-11-29: matched stage eligibility and maximum battle HP for the damage caps in both languages."
     },
     {
       "ko": "docs/public/roadmap.md",
@@ -250,9 +250,9 @@
     {
       "ko": "docs/public/enemy-air-raids.md",
       "en": "docs/en/public/enemy-air-raids.md",
-      "review": "2026-11-27: compared the published HeavyMach 1 essay, the candidate 09 art record, the exact damage formula, and the first three stage 11 waves. Corrected attribution to the author of the restoration essay in both languages. Checked the personal account against the pinned HeavyMach 1 restoration essay and reviewed the art, schedule and damage against their sources in both languages. Matched the before-and-after gameplay captures and their version labels in both languages. 2026-11-28: matched the v0.8.4 source and PWA scope, and checked the updated enemy raid references and damage figures. 2026-11-29: matched the F-15 scope note and kept the first-person design account in both languages.",
-      "ko_sha256": "6b3e37f21fb7c4a58e7adb0f4a6f81c1eb0ed3158d8a2577ea85e8f513e81d62",
-      "en_sha256": "185ce804ac14d35ae0a3231137f5a85e3116a1f830e57fee7d6b7d50b54b3ec0"
+      "review": "2026-11-27: compared the published HeavyMach 1 essay, the candidate 09 art record, the exact damage formula, and the first three stage 11 waves. Corrected attribution to the author of the restoration essay in both languages. Checked the personal account against the pinned HeavyMach 1 restoration essay and reviewed the art, schedule and damage against their sources in both languages. Matched the before-and-after gameplay captures and their version labels in both languages. 2026-11-28: matched the v0.8.4 source and PWA scope, and checked the updated enemy raid references and damage figures. 2026-11-29: matched the F-15 scope note and kept the first-person design account in both languages. 2026-11-29: matched the first scheduled sortie and live-mech condition in both languages.",
+      "ko_sha256": "d63632930c0816b51a6d86a0885647bbd9a4c34f139d3e3556dd000f1c0bedf5",
+      "en_sha256": "41f75f57f02a8498114638bebe7e4e31fbbd9659f269419cea5393442d8a4f2d"
     }
   ]
 }
