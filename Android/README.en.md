@@ -19,7 +19,9 @@ Open this `Android/` folder in Android Studio. Use Android SDK 36, NDK 26.3.1157
 | Regular | `com.gelb2.machdefense.restored` | `app/build/outputs/apk/normal/debug/app-normal-debug.apk` |
 | Cheat | `com.gelb2.machdefense.validation` | `app/build/outputs/apk/cheat/debug/app-cheat-debug.apk` |
 
-Builds target arm64 on Android 8 (API 26) or later. Tested devices are a Galaxy SM-S731N and an API 36 arm64 emulator. Both apps use development signing and separate saves. Production signing has not been prepared.
+Builds target arm64 on Android 8 (API 26) or later. Tested devices include a Galaxy SM-S731N and an API 36 arm64 emulator. The commands above build local debug APKs, with separate saves for the two variants.
+
+The v0.8.6 regular APK on GitHub comes from `normalRelease` and the cheat APK from `cheatDebug`. Both use the existing development certificate and can update earlier APKs signed with that certificate. Google Play signing is outside this distribution. [Downloads and installation](../docs/en/public/build-and-install.md#android)
 
 `prepare_assets.py` packages repository resources into the APK and creates a hash inventory. Running the game needs no external original package or download server. APKs, Gradle caches, and personal SDK paths are excluded from Git.
 

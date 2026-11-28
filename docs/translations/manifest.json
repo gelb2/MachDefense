@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-11-28",
+  "reviewed": "2026-11-29",
   "source_basis": "20b714c helicopter records and 859fb67 release editorial; origin/main c7cfd8a author correction and remote publication history integrated paragraph by paragraph.",
   "pairs": [
     {
@@ -61,9 +61,9 @@
     {
       "ko": "docs/public/features.md",
       "en": "docs/en/public/features.md",
-      "ko_sha256": "af3654a59844d289f15cbc1759c3b75b174f9015ef012f48fed5fd5bcd699784",
-      "en_sha256": "efcc5a72ff635cfd37de1d3a9d2c4ad84f2eeca5526c627ab5a322b6ee408aef",
-      "review": "2026-11-10 gameplay publication: matched original/additional feature distinction, four helicopter names and unfinished status, supplied Stage 55 image and existing video captions, full-image links and original clip times in both languages. 2026-11-27: checked v0.8 release and enemy raid wording in both languages. Rewrote the raid summary in both languages and checked warning and wave timing against the schedule. 2026-11-27: matched Crossfire behavior, completion status, and current v0.8.3 references in both languages."
+      "ko_sha256": "e20f29e031307977a20def05acdb272a350f555f7159fa1e136c5bb7fe606f41",
+      "en_sha256": "dd41fac721ca0e5b4036e3ab4f02342de6b4c865fb50f2020a55978e039214a7",
+      "review": "2026-11-10 gameplay publication: matched original/additional feature distinction, four helicopter names and unfinished status, supplied Stage 55 image and existing video captions, full-image links and original clip times in both languages. 2026-11-27: checked v0.8 release and enemy raid wording in both languages. Rewrote the raid summary in both languages and checked warning and wave timing against the schedule. 2026-11-27: matched Crossfire behavior, completion status, and current v0.8.3 references in both languages. 2026-11-29: matched both jets, eligibility, independent counts, and arrival timing in both languages."
     },
     {
       "ko": "docs/public/gameplay.md",
@@ -103,9 +103,9 @@
     {
       "ko": "Android/README.md",
       "en": "Android/README.en.md",
-      "ko_sha256": "e3797aba5ef843ea5889b52c147388cba5abaf9a7e52d4ce997ea7bcf3333787",
-      "en_sha256": "a63bd7ab1d747c0a841dce501cd1b1c2c1bbf9f7f80a5dd7bf58633d6a0f3f0d",
-      "review": "paragraphs, author voice, figures, status, commands, links"
+      "ko_sha256": "a85d3c23a5a89333cdc5a9c5303c6f2ebe2ce8b5c2e88e50e1028d22152b4289",
+      "en_sha256": "695c07a4e0a4c80629cdeaa8a0cd259db600258db0c12e0637cafe2a9e7e1090",
+      "review": "paragraphs, author voice, figures, status, commands, links 2026-11-29: matched local debug variants, published APK variants, and development signing in both languages."
     },
     {
       "ko": "Web/README.md",
@@ -173,9 +173,9 @@
     {
       "ko": "docs/public/implementation-status.md",
       "en": "docs/en/public/implementation-status.md",
-      "ko_sha256": "b18015cf5cc65ead45927567e4299a1370c2b3128d706995da16034dbda6404a",
-      "en_sha256": "ed165e252d88d6537cb2bc5d24f58d9bf5d31168abde23a63bbfb41fa00a06da",
-      "review": "2026-11-11 Sass source refresh: matched v0.7 versus later hotfix/platform coverage, unfinished helicopter hold, known test failures, completed writing tasks, current author sources and source-guide links in both languages. 2026-11-27: matched Crossfire behavior, completion status, and current v0.8.3 references in both languages."
+      "ko_sha256": "c65e443e512e6178b9da8b21577c2b67f416c7c203e23d0f43f8ac4dad6b765a",
+      "en_sha256": "1c285253a348bdf61180cebc577d0b003e3abdbefbadd99e4ed526ea2de6d9bd",
+      "review": "2026-11-11 Sass source refresh: matched v0.7 versus later hotfix/platform coverage, unfinished helicopter hold, known test failures, completed writing tasks, current author sources and source-guide links in both languages. 2026-11-27: matched Crossfire behavior, completion status, and current v0.8.3 references in both languages. 2026-11-29: matched current v0.8.6 platform distribution and past validation scope in both languages."
     },
     {
       "ko": "docs/public/roadmap.md",
@@ -250,9 +250,9 @@
     {
       "ko": "docs/public/enemy-air-raids.md",
       "en": "docs/en/public/enemy-air-raids.md",
-      "review": "2026-11-27: compared the published HeavyMach 1 essay, the candidate 09 art record, the exact damage formula, and the first three stage 11 waves. Corrected attribution to the author of the restoration essay in both languages. Checked the personal account against the pinned HeavyMach 1 restoration essay and reviewed the art, schedule and damage against their sources in both languages. Matched the before-and-after gameplay captures and their version labels in both languages. 2026-11-28: matched the v0.8.4 source and PWA scope, and checked the updated enemy raid references and damage figures.",
-      "ko_sha256": "b76d2b135fb85ab8450037cb8a4e9e8eb9c60da25e61df0da7b55aede796069a",
-      "en_sha256": "9c041b85bd70d0b459d36cababa9ff17c2b756df76d25cd29655e90a9733ffbb"
+      "review": "2026-11-27: compared the published HeavyMach 1 essay, the candidate 09 art record, the exact damage formula, and the first three stage 11 waves. Corrected attribution to the author of the restoration essay in both languages. Checked the personal account against the pinned HeavyMach 1 restoration essay and reviewed the art, schedule and damage against their sources in both languages. Matched the before-and-after gameplay captures and their version labels in both languages. 2026-11-28: matched the v0.8.4 source and PWA scope, and checked the updated enemy raid references and damage figures. 2026-11-29: matched the F-15 scope note and kept the first-person design account in both languages.",
+      "ko_sha256": "6b3e37f21fb7c4a58e7adb0f4a6f81c1eb0ed3158d8a2577ea85e8f513e81d62",
+      "en_sha256": "185ce804ac14d35ae0a3231137f5a85e3116a1f830e57fee7d6b7d50b54b3ec0"
     }
   ]
 }
