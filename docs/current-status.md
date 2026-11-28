@@ -1,3 +1,13 @@
+# 현행 배포 — v0.8.6
+
+2026-11-29. GitHub 배포 태그는 `v0.8.6`, 제품 커밋은 `3c8a527`이다. 웹·PWA 빌드는 `752b59b650ab7d90`이다. GitHub에서 Android 정식·치트 0.8.6(14)와 Apple Silicon용 Tauri Mac 0.8.6을 제공한다. iOS·iPadOS 0.8.6(14)은 Xcode 소스와 개발 서명 빌드가 기준이다. [공개 릴리스](https://github.com/gelb2/MachDefense/releases/tag/v0.8.6) · [설치 안내](public/build-and-install.md)
+
+- 안드로이드는 에뮬레이터에서 기존 앱을 갱신해 시작 화면을 확인했다. Mac은 앱 창과 자동 업데이트 서명을 확인했다. iOS는 iPhone 시뮬레이터 시작 화면과 개발 서명 아카이브를 확인했다.
+- 웹은 Chromium과 WebKit에서 v0.8.5 저장을 유지한 채 갱신하고 오프라인으로 다시 열었다. 운영 PWA의 파일 121개를 검증한 패키지와 대조했다. [웹 검사 절차](release-process.md#pwa-배포-검사)
+- v0.8.3은 자동 락온과 탭 발사를, v0.8.4는 Su-33의 헬기 요격을 추가했다. v0.8.5에서 기체별 피해 상한을 F-15 125%, Su-33 180%로 조정했다. v0.8.6에서 Su-33 빔 폭을 기본 레이저포탑과 맞췄다. [변경 이력](../CHANGELOG.md) · [공습 규칙](game-design.md#적-공습기) · [빔 검사](evidence/su33-laser-width-20261129.md)
+
+[현행 TODO](usability-todo.md)에 보류와 미검사 범위를 기록한다. 아래는 당시 작업 기록이다.
+
 # 크로스파이어 자동 락온과 탭 발사 — 2026-11-27
 
 v0.8.3에 포함한다. 화면 안의 적 한 대를 표시하며, 탭하면 발사 조건을 충족한 메크 중 가장 가까운 한 대가 기존 크로스파이어 탄을 발사한다. iPhone 시뮬레이터, Android 에뮬레이터, Chrome·WebKit의 오프라인 웹, macOS Tauri 치트 빌드에서 확인했다. [동작과 검사 결과](evidence/crossfire-lockon-20261127.md).

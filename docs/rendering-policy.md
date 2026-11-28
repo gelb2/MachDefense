@@ -16,6 +16,10 @@
 
 안전 영역 때문에 원본 생산 HUD 위가 비면 `GameUI_MachSlot.png`의 빈 금속판 상단 2px만 화면 위까지 이어 그린다. 셀 창·숫자·생산 버튼과 입력 좌표는 옮기지 않는다. 원본 판이 이미 화면 위를 덮는 iPad 배치에서는 추가로 그리지 않는다. 원본 PNG와 월드 표시 범위는 그대로다. [검사와 남은 월드 과제](evidence/iphone-hud-top-20261106.md).
 
+## 적 공습과 크로스파이어 표시
+
+Su-33의 푸른 이온 빔 폭은 기본 레이저포탑의 탄도 이미지 높이를 기준으로 계산한다. 폰·패드의 공용 Frame과 웹 치트판에서 같은 폭을 확인했다. 크로스파이어는 공용 Frame에 모서리·연결선·LOCKED를 그린다. [공습 표시와 검사](evidence/su33-laser-width-20261129.md) · [크로스파이어 표시 코드](../Sources/Core/Presentation/CrossfireLockOverlay.hpp) · [락온 검사](evidence/crossfire-lockon-20261127.md)
+
 ## 플랫폼과 채택 그림
 
 공용 Frame은 [Apple](../Sources/Platform/Apple/MDRenderer.mm), [Android](../Android/app/src/main/cpp/Renderer.cpp), [웹](../Web/src/Renderer.cpp) 렌더러가 소비한다. 추가 단계 그림은 [기획의 v0.5 외형 확정](game-design.md#v05-외형-확정과-생산-목록)과 [런타임 자원 명세](../Art/Level10/20261107/runtime-art.json)를 따른다. 시안 폴더의 모든 그림이 앱 채택본인 것은 아니다.

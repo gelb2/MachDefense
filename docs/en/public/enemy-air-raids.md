@@ -4,6 +4,8 @@
 [한국어](../../public/enemy-air-raids.md) | [English](enemy-air-raids.md)
 <!-- language-nav:end -->
 
+This article follows the F-15 STOL/MTD. For the current Su-33 rules and how the two jets share a schedule, see [Enemy air raids](features.md#enemy-air-raids).
+
 ## Moonlight and Lux Lunae
 
 The original game had an allied air strike. When I added enemy raids to MachDefense, we reused the allied aircraft’s flight and explosion effects. The enemy jets target my mechs. A red reticle shows where the cluster bombs will fall.

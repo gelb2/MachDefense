@@ -19,7 +19,9 @@ Android Studio에서 이 `Android/` 폴더를 연다. Android SDK 36, NDK 26.3.1
 | 일반 | `com.gelb2.machdefense.restored` | `app/build/outputs/apk/normal/debug/app-normal-debug.apk` |
 | 치트 | `com.gelb2.machdefense.validation` | `app/build/outputs/apk/cheat/debug/app-cheat-debug.apk` |
 
-Android 8(API 26) 이상 arm64 대상으로 빌드한다. 실제 확인한 기기는 Galaxy SM-S731N과 API 36 arm64 에뮬레이터다. 두 앱은 개발용 서명이며 별도 저장을 쓴다. 공개 배포용 서명은 아직 준비하지 않았다.
+Android 8(API 26) 이상 arm64를 대상으로 빌드한다. 확인 기기에는 Galaxy SM-S731N과 API 36 arm64 에뮬레이터가 있다. 위 명령으로 로컬 디버그 APK를 빌드한다. 두 앱은 별도 저장을 쓴다.
+
+GitHub의 v0.8.6 정식 APK는 `normalRelease`, 치트 APK는 `cheatDebug`로 빌드했다. 두 APK는 기존 개발 인증서로 서명했으며 같은 인증서를 쓴 이전 APK 위에 설치할 수 있다. Google Play 서명은 이 배포 범위 밖이다. [다운로드와 설치](../docs/public/build-and-install.md#android)
 
 `prepare_assets.py`가 저장소의 실행 자원을 APK에 넣고 해시 목록을 만든다. 게임 실행에 외부 원본 패키지나 다운로드 서버가 필요하지 않다. APK·Gradle 캐시·개인 SDK 경로는 Git에 넣지 않는다.
 

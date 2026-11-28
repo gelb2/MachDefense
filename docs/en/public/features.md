@@ -6,7 +6,9 @@
 
 ## Enemy air raids
 
-Starting in Stage 11, enemy jets target allied mechs. A red reticle marks where the cluster bombs will fall. The first raid comes 60 seconds into battle. Further raids come every 20 to 45 seconds with one to three jets, arriving one at a time at 1.5-second intervals. [Raid schedule and damage](enemy-air-raids.md)
+From Stage 11, the F-15 STOL/MTD targets allied mechs with cluster bombs and the Su-33 targets allied helicopters with unguided missiles and blue lasers. A red reticle marks the threatened position.
+
+The first wave is scheduled at 60 seconds. Later waves are 20–45 seconds apart. The schedule calls for one to three jets per eligible type, spaced 1.5 seconds apart within each type. A three-jet entry sends three F-15s if only mechs are present, three Su-33s if only helicopters are present, or three of each if both are present. [Combat rules (Korean)](../../game-design.md#적-공습기) · [F-15 design story](enemy-air-raids.md)
 
 ## Recurring emergency resupply
 
