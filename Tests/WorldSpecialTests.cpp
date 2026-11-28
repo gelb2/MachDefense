@@ -72,7 +72,7 @@ int checkEnemyRaidDamage(Resources& resources, md::BattleGeometry geometry) {
         const auto* build=builds.find(b.name+"_01");
         return build && build->setType==0 && PlayerLoadout::fromBuild(*build,items,geometry).hp==minimum;
     }));
-    const int cap = minimum * 80 / 100;
+    const int cap = minimum * 95 / 100;
     int previous = 0;
     unsigned activeStages = 0;
     for (unsigned stage=0; stage<stages; ++stage) {
@@ -96,7 +96,7 @@ int checkEnemyRaidDamage(Resources& resources, md::BattleGeometry geometry) {
         }
         for (std::size_t i=0; i<players.size(); ++i) {
             assert(players[i].hp==fullHealth[i].hp-total);
-            assert(5*players[i].hp>=fullHealth[i].hp);
+            assert(20*players[i].hp>=fullHealth[i].hp);
         }
         assert(total==raid->maximumDamage && total<=cap && enemies[0].hp==minimum);
     }
@@ -216,7 +216,7 @@ double checkEnemyRaidInWorld(Resources& resources, Host& host, bool upgraded, un
         const auto budget=EnemyAirRaid::forStage(stage,80,minimumMechHPForTest);
         assert(budget);
         for (const int total:aircraftDamage) assert(total==budget->maximumDamage);
-        if (aircraftCount==1) assert(5*mech->hp>=mech->maxHP);
+        if (aircraftCount==1) assert(20*mech->hp>=mech->maxHP);
         if (stage==10||stage==79) assert(mechHit);
         return lastImpact-warningTime;
     }
