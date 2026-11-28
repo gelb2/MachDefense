@@ -4,7 +4,22 @@
 [한국어](implementation-status.md) | [English](../en/public/implementation-status.md)
 <!-- language-nav:end -->
 
-2026-11-11 갱신. 게임 릴리즈는 **v0.7**이다. 11월 10일 main·운영 웹과 iPhone 설치본에 반영한 후속 핫픽스도 아래에 구분했다. [릴리즈](https://github.com/gelb2/MachDefense/releases/tag/v0.7) · [변경 이력](../../CHANGELOG.md)
+## 현행 배포 v0.8.6
+
+| 플랫폼 | 제공물과 확인 범위 |
+|---|---|
+| 웹·PWA | 빌드 `752b59b650ab7d90`. Chrome과 WebKit에서 갱신, 저장 보존, 오프라인 실행을 확인했다. |
+| Android | v0.8.6(14) 정식·치트 APK를 개발 인증서로 서명했다. 이전 APK와 같은 인증서를 사용한다. |
+| Tauri Mac | macOS 14 이상 Apple Silicon용 앱이다. 설치 파일과 서명된 업데이트 패키지를 제공한다. |
+| iOS·iPadOS | Xcode 프로젝트에서 개발 서명 앱을 빌드한다. v0.8.6 기록에는 iPhone 시뮬레이터 검사가 있다. |
+
+F-15 기체당 피해는 최약체 메크 최대 체력의 125%, Su-33은 최약체 헬기 최대 체력의 180%가 상한이다. Su-33 레이저 굵기는 레이저포탑과 같다. 크로스파이어는 자동 락온한 적을 탭해 발사할 수 있다.
+
+[릴리스와 다운로드](https://github.com/gelb2/MachDefense/releases/tag/v0.8.6) · [설치 안내](build-and-install.md) · [추가 기능](features.md) · [검증 기록](../current-status.md#현행-배포--v086)
+
+## v0.7 확인 기록 — 2026년 11월
+
+11월 10일 main·운영 웹·iPhone 설치본에 반영한 후속 핫픽스까지 포함한다. [v0.7 릴리스](https://github.com/gelb2/MachDefense/releases/tag/v0.7)
 
 | 영역 | 구현과 확인 범위 |
 |---|---|

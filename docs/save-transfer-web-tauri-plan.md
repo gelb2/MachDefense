@@ -1,6 +1,8 @@
 # 복원 코드 공용 모듈과 웹·PWA·Tauri Mac 계획
 
-2026-11-07 현재: Apple·Android·웹/PWA의 전체 5슬롯 복원과 운영 배포는 완료했다. [플랫폼별 검사](evidence/save-transfer-all-platforms-20261106.md) · [v0.5 배포 검사](evidence/v05-release-20261107.md). Tauri 앱과 PWA 최초 업데이트 전환 보강은 남았다. 단일 슬롯·확장 설정은 채택 전 제안이다. 아래 구현 순서와 초기 브랜치명은 당시 기록이다.
+현재 Tauri Mac도 공용 MD1 코덱을 쓰며 진행을 앱 데이터 폴더에 저장한다. [Tauri 저장과 복원](../Desktop/Tauri/README.md#저장과-복원) · [현재 상태](current-status.md)
+
+2026-11-07 당시: Apple·Android·웹/PWA의 전체 5슬롯 복원과 운영 배포는 완료했다. [플랫폼별 검사](evidence/save-transfer-all-platforms-20261106.md) · [v0.5 배포 검사](evidence/v05-release-20261107.md). Tauri 앱과 PWA 최초 업데이트 전환 보강은 남았다. 단일 슬롯·확장 설정은 채택 전 제안이다. 아래 구현 순서와 초기 브랜치명은 당시 기록이다.
 
 2026-11-06. 계획 작성 기준은 develop `ae08521`이다. 계획은 `docs/shared-save-web-plan`에서 작성했다. 후속 PWA 우선 개발 지시에 따라 `feat/web-pwa`를 분기해 웹 실행기·5슬롯 복원·PWA를 구현했다. [현재 결과와 미완료 검사](evidence/web-pwa-20261106.md)를 먼저 읽는다. 아래 단일 슬롯·확장 설정·Tauri 항목에는 후속 계획도 포함된다.
 

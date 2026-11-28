@@ -4,7 +4,22 @@
 [한국어](../../public/implementation-status.md) | [English](implementation-status.md)
 <!-- language-nav:end -->
 
-Updated 2026-11-11. The game release is **v0.7**. Follow-up hotfixes applied to main, the live web build, and the iPhone installation on November 10 are distinguished below. [Release](https://github.com/gelb2/MachDefense/releases/tag/v0.7) · [Changelog](../../../CHANGELOG.en.md)
+## Current release v0.8.6
+
+| Platform | Distribution and verification |
+|---|---|
+| Web / PWA | Build `752b59b650ab7d90`. Chrome and WebKit checks covered updates, save preservation, and offline play. |
+| Android | Development-signed regular and cheat APKs for v0.8.6 (14). The release APKs retain the signing certificate used by the previous APKs. |
+| Tauri Mac | Apple Silicon app for macOS 14 and later, with an installer and a signed updater package. |
+| iOS / iPadOS | Build a development-signed app from the Xcode project. The v0.8.6 record includes an iPhone simulator check. |
+
+The release includes a 125% F-15 damage cap based on the weakest mech and a 180% Su-33 cap based on the weakest helicopter. The Su-33 laser has the same width as the Laser Turret beam. Crossfire lets you tap a locked enemy to fire.
+
+[Release and downloads](https://github.com/gelb2/MachDefense/releases/tag/v0.8.6) · [Install](build-and-install.md) · [New features](features.md) · [Verification record (Korean)](../../current-status.md#현행-배포--v086)
+
+## v0.7 validation record — November 2026
+
+This record includes the November 10 follow-up fixes to main, the live web build, and the iPhone installation. [v0.7 release](https://github.com/gelb2/MachDefense/releases/tag/v0.7)
 
 | Area | Implementation and verified coverage |
 |---|---|
