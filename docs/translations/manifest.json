@@ -5,16 +5,16 @@
     {
       "ko": "README.md",
       "en": "README.en.md",
-      "ko_sha256": "cc8fc17976e3faa41505405b2dec8368a783220953043442c997dd6ad00274f5",
-      "en_sha256": "42c18cd00355a0d4476c330e8758a6723385e2eb5d9488026d1b1351fee94cb4",
-      "review": "2026-11-11 Sass source refresh: matched v0.7 versus later hotfix/platform coverage, unfinished helicopter hold, known test failures, completed writing tasks, current author sources and source-guide links in both languages. 2026-11-22: reviewed the full bilingual trilogy reflection and retained the existing Korean author edit from public main. 2026-11-23: checked both languages of the links to the other developer statements. 2026-11-27: checked v0.8 release and enemy raid wording in both languages. 2026-11-27: checked the v0.8.1 hotfix and download links in both languages. Compared the raid section with the author’s restored-game README and linked the design essay in both languages. Matched the before-and-after gameplay captures and their version labels in both languages. Matched the v0.8.2 release and current download references in both languages. 2026-11-27: matched Crossfire behavior, completion status, and current v0.8.3 references in both languages. 2026-11-28: matched the v0.8.4 source and PWA scope, and checked the updated enemy raid references and damage figures."
+      "ko_sha256": "9888ceb18dae55d2d56f44807e11e6157d27af327c7e84ee1a791fa208b1d140",
+      "en_sha256": "c33658e9474e96273d88efe670644d8483ad585d806ad4298432cf2b3d734686",
+      "review": "2026-11-11 Sass source refresh: matched v0.7 versus later hotfix/platform coverage, unfinished helicopter hold, known test failures, completed writing tasks, current author sources and source-guide links in both languages. 2026-11-22: reviewed the full bilingual trilogy reflection and retained the existing Korean author edit from public main. 2026-11-23: checked both languages of the links to the other developer statements. 2026-11-27: checked v0.8 release and enemy raid wording in both languages. 2026-11-27: checked the v0.8.1 hotfix and download links in both languages. Compared the raid section with the author’s restored-game README and linked the design essay in both languages. Matched the before-and-after gameplay captures and their version labels in both languages. Matched the v0.8.2 release and current download references in both languages. 2026-11-27: matched Crossfire behavior, completion status, and current v0.8.3 references in both languages. 2026-11-28: matched the v0.8.4 source and PWA scope, and checked the updated enemy raid references and damage figures. 2026-11-29: matched the v0.8.6 release updates, download links or beam-width description in both languages."
     },
     {
       "ko": "CHANGELOG.md",
       "en": "CHANGELOG.en.md",
-      "ko_sha256": "46862ea5e6075086a7ab2c33dc5666eb51895a6713833c62b4a7267cdc6ee91b",
-      "en_sha256": "6d3239586f7c3c762ff3b1a94eb349d47e2937a88c96176e5c82a383f6049da6",
-      "review": "2026-11-10 author revision: compared requested title/subtitle, top placement and exact Korean opening/addition, complete restoration of material 4 with subsequent correction, source-collection links, original error blocks and retained separate methodology in both languages. 2026-11-27: checked v0.8 release and enemy raid wording in both languages. 2026-11-27: checked the v0.8.1 hotfix and download links in both languages. Matched the v0.8.2 release and current download references in both languages. 2026-11-27: matched Crossfire behavior, completion status, and current v0.8.3 references in both languages. 2026-11-28: matched the v0.8.4 source and PWA scope, and checked the updated enemy raid references and damage figures."
+      "ko_sha256": "8b300a5b6f543e00c0c5a11e329d7ece337d3ff613914afd22c5fd1e9233e60c",
+      "en_sha256": "513047819d6f02d4b059c8ae2885975a01d697cdd97af66266130c0537ec341d",
+      "review": "2026-11-10 author revision: compared requested title/subtitle, top placement and exact Korean opening/addition, complete restoration of material 4 with subsequent correction, source-collection links, original error blocks and retained separate methodology in both languages. 2026-11-27: checked v0.8 release and enemy raid wording in both languages. 2026-11-27: checked the v0.8.1 hotfix and download links in both languages. Matched the v0.8.2 release and current download references in both languages. 2026-11-27: matched Crossfire behavior, completion status, and current v0.8.3 references in both languages. 2026-11-28: matched the v0.8.4 source and PWA scope, and checked the updated enemy raid references and damage figures. 2026-11-29: matched the v0.8.6 release updates, download links or beam-width description in both languages."
     },
     {
       "ko": "CREDITS.md",
@@ -47,9 +47,9 @@
     {
       "ko": "docs/public/build-and-install.md",
       "en": "docs/en/public/build-and-install.md",
-      "ko_sha256": "caa9b39ca595e031d3de3ae9524b2b5e937ad2600daa221a8c959b21bcd1ce57",
-      "en_sha256": "ca1b68256347b9126e711104c7c18b72282258331ab3392419b45027b8311421",
-      "review": "2026-11-07 v0.6: platform/build instructions, contributor credit, version, tested scope and pending work compared in Korean and English; author text preserved. 2026-11-27: checked v0.8 release and enemy raid wording in both languages. 2026-11-27: checked the v0.8.1 hotfix and download links in both languages. Matched the v0.8.2 release and current download references in both languages. 2026-11-27: matched Crossfire behavior, completion status, and current v0.8.3 references in both languages."
+      "ko_sha256": "6937a7a2e8b32d7b95c01e267ea97eb364b72db2e1d3f800dee951e5aabb750a",
+      "en_sha256": "79aa2a586b8ecf580dae29ecdf3301b03758dc5d18b8f0c25dc215c50e2685e2",
+      "review": "2026-11-07 v0.6: platform/build instructions, contributor credit, version, tested scope and pending work compared in Korean and English; author text preserved. 2026-11-27: checked v0.8 release and enemy raid wording in both languages. 2026-11-27: checked the v0.8.1 hotfix and download links in both languages. Matched the v0.8.2 release and current download references in both languages. 2026-11-27: matched Crossfire behavior, completion status, and current v0.8.3 references in both languages. 2026-11-29: matched the v0.8.6 release updates, download links or beam-width description in both languages."
     },
     {
       "ko": "docs/public/development-history.md",
