@@ -164,12 +164,16 @@ void World::fireSu33Laser(Vec2 muzzle,Vec2 destination,const WeaponDefinition& l
         flash->start(float(time()));
     }
     if(auto* beam=acquired()) {
-        const auto width=resources_.imageSize("Efx_Ion03.png").x;
+        const auto beamSize=resources_.imageSize("Efx_Ion03.png");
+        const float turretTrailHeight=resources_.imageSize("Efx_BulletTrail.png").y;
         beam->blend=Blend::additive;
         beam->life=.085f;
         beam->position={muzzle.x+delta.x*.5f,muzzle.y+delta.y*.5f};
         beam->angle=angle;
-        beam->scale={std::hypot(delta.x,delta.y)/std::max(1.f,width*geometry_.deviceScale),.24f};
+        // The gun trail applies deviceScale to its height directly. The ion
+        // sprite receives deviceScale during particle presentation instead.
+        beam->scale={std::hypot(delta.x,delta.y)/std::max(1.f,beamSize.x*geometry_.deviceScale),
+                     turretTrailHeight/std::max(1.f,beamSize.y)};
         setParticleImage(beam,"Efx_Ion03.png",1,1);
         beam->start(float(time()));
     }
