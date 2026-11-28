@@ -111,7 +111,7 @@ I added upgrade stages for turrets, base equipment, and special attacks whose or
 
 - Expanded battlefield, menu, and HUD display areas for iPhone and iPad screens.
 - Android and web hosts using the same C++ game code and resources.
-- A single-line code that transfers all 5 profiles between iPhone, iPad, Android, and web/PWA. [Instructions](docs/en/public/gameplay.md).
+- A single-line code that transfers all 5 profiles between iPhone, iPad, Android, web/PWA, and Tauri Mac. [Instructions](docs/en/public/gameplay.md).
 - Regular and cheat testing apps with separate saves.
 
 [Added features and design intentions](docs/en/public/features.md) · [Controls and saves](docs/en/public/gameplay.md)

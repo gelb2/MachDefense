@@ -13,7 +13,7 @@
 | Tauri Mac | Apple Silicon app for macOS 14 and later, with an installer and a signed updater package. |
 | iOS / iPadOS | Build a development-signed app from the Xcode project. The v0.8.6 record includes an iPhone simulator check. |
 
-The release includes a 125% F-15 damage cap based on the weakest mech and a 180% Su-33 cap based on the weakest helicopter. The Su-33 laser has the same width as the Laser Turret beam. Crossfire lets you tap a locked enemy to fire.
+The damage cap for one F-15 is 125% of the lowest maximum battle HP in the mech build catalog. For one Su-33, the cap is 180% of the lowest maximum battle HP among helicopters that can be unlocked by that stage. The Su-33 laser has the same width as the Laser Turret beam. Crossfire lets you tap a locked enemy to fire.
 
 [Release and downloads](https://github.com/gelb2/MachDefense/releases/tag/v0.8.6) · [Install](build-and-install.md) · [New features](features.md) · [Verification record (Korean)](../../current-status.md#현행-배포--v086)
 

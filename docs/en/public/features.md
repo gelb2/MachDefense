@@ -8,7 +8,7 @@
 
 From Stage 11, the F-15 STOL/MTD targets allied mechs with cluster bombs and the Su-33 targets allied helicopters with unguided missiles and blue lasers. A red reticle marks the threatened position.
 
-The first wave is scheduled at 60 seconds. Later waves are 20–45 seconds apart. The schedule calls for one to three jets per eligible type, spaced 1.5 seconds apart within each type. A three-jet entry sends three F-15s if only mechs are present, three Su-33s if only helicopters are present, or three of each if both are present. [Combat rules (Korean)](../../game-design.md#적-공습기) · [F-15 design story](enemy-air-raids.md)
+The first wave is scheduled at 60 seconds. Later waves are 20–45 seconds apart. The schedule assigns one to three jets to each type, with 1.5 seconds between slots. At each slot, an F-15 launches if an allied mech is alive, and a Su-33 launches if an allied helicopter is alive. Across a three-slot wave, that means three F-15s if only mechs stay alive, three Su-33s if only helicopters stay alive, or three of each if both stay alive. If neither target is alive at the scheduled time, no jet launches. [Combat rules (Korean)](../../game-design.md#적-공습기) · [F-15 design story](enemy-air-raids.md)
 
 ## Recurring emergency resupply
 
@@ -48,7 +48,7 @@ Battlefield and HUD display areas were adjusted for current devices. World rende
 
 When adding Android, I instructed Codex not to change files used by the Apple app. Game rules stayed in shared C++, while Android gained rendering, input, audio, and storage connections. The web version builds the same game code as WebAssembly.
 
-On iPhone, iPad, Android, and web/PWA, GET CODE exports all 5 profiles as one line. ENTER CODE validates the input and restores the same slot states after confirmation. It transfers game-save data without a server or account. Every platform uses the shared codec and C++ menu. [Cross-platform recovery checks](../../evidence/save-transfer-all-platforms-20261106.md).
+On iPhone, iPad, Android, web/PWA, and Tauri Mac, GET CODE exports all 5 profiles as one line. ENTER CODE validates the input and restores the same slot states after confirmation. It transfers game-save data without a server or account. Every platform uses the shared codec and C++ menu. [Cross-platform recovery checks (Korean)](../../evidence/save-transfer-all-platforms-20261106.md) · [Tauri Mac recovery](../../../Desktop/Tauri/README.en.md#saves-and-recovery)
 
 ## Automatic Crossfire lock-on
 
