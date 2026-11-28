@@ -64,8 +64,19 @@ struct Su33BrowserScene {
         world=std::make_unique<World>(resources,host,save,0,geometry,123);
         world->start(79);
         world->setViewport(width,height);
-        target=world->validationSu33Scene(mode%100);
+        const auto scenario=mode%100;
+        target=world->validationSu33Scene(scenario==12?0:scenario);
         initialPosition=world->actor(target)->position;
+        if (scenario==12) {
+            const float scale=geometry.deviceScale;
+            auto* turret=world->actor(world->validationSpawn("Tur_Lsr_01",true,{-150*scale,-115*scale}));
+            // Start with a loaded turret so both live attacks can appear in the same frame.
+            for (auto& gun:turret->weapons) gun.controller.setReload(-3.f);
+            auto* dummy=world->actor(world->validationSpawn("Tur_Gun_01",false,{-150*scale,55*scale}));
+            dummy->weapons.clear();
+            dummy->attackCheck=1e9f;
+            dummy->hp=dummy->maxHP=100000;
+        }
     }
     std::string inspect() {
         Frame frame;
@@ -81,6 +92,12 @@ struct Su33BrowserScene {
             return std::count_if(frame.meshes.begin(),frame.meshes.end(),[&](const auto& mesh) {
                 return mesh.image==image;
             });
+        };
+        const auto beamWidth=[&](std::string_view image) {
+            const auto it=std::find_if(frame.sprites.begin(),frame.sprites.end(),[&](const auto& sprite) {
+                return sprite.image==image&&sprite.color.a>0;
+            });
+            return it==frame.sprites.end()?0.f:it->destination.height;
         };
         const bool planeOnScreen=std::any_of(frame.sprites.begin(),frame.sprites.end(),[&](const auto& sprite) {
             const auto rect=sprite.destination;
@@ -109,6 +126,8 @@ struct Su33BrowserScene {
            <<"\",\"planeVisuals\":"<<countSprite("EnemyAirStrikeSu33.png")
            <<",\"planeOnScreen\":"<<planeOnScreen
            <<",\"beamVisuals\":"<<countSprite("Efx_Ion03.png")+countMesh("Efx_Ion03.png")
+           <<",\"su33BeamWidth\":"<<beamWidth("Efx_Ion03.png")
+           <<",\"turretBeamWidth\":"<<beamWidth("Efx_BulletTrail.png")
            <<",\"warningVisuals\":"<<countSprite("TargetEnemyRaid.png")
            <<",\"laserSounds\":"<<soundCount("Plasma02.wav")
            <<",\"initialPosition\":["<<initialPosition.x<<','<<initialPosition.y<<']'

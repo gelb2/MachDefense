@@ -10,7 +10,10 @@ const browser = await (engine === 'webkit' ? webkit : chromium).launch({
     headless: true,
     ...(engine === 'chromium' ? {executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'} : {}),
 });
-const page = await browser.newPage({viewport: {width: 420, height: 880}});
+const page = await browser.newPage({
+    viewport: {width: 420, height: 880},
+    deviceScaleFactor: mode === 'beam-width' ? 3 : 1,
+});
 const errors = [];
 const result = {engine, mode, scenarios: [], errors};
 page.on('pageerror', error => errors.push(error.message));
@@ -93,6 +96,20 @@ async function checkScenario(index, name) {
     }
 }
 
+async function captureBeamComparison(index, name, viewport) {
+    await page.setViewportSize(viewport);
+    await sceneCommand(30, index);
+    for (let frame = 0; frame < 250; ++frame) {
+        const state = await sceneCommand(31, 1);
+        if (state.planeOnScreen && state.laserShots >= 12 && state.su33BeamWidth > 0 && state.turretBeamWidth > 0) {
+            const screenshot = `beam-${name}.png`;
+            await page.locator('#game').screenshot({path: path.join(output, screenshot)});
+            return {name, screenshot, frame: frame + 1, su33: state.su33BeamWidth, turret: state.turretBeamWidth};
+        }
+    }
+    assert.fail(`No simultaneous laser frame for ${name}`);
+}
+
 try {
     await page.goto(url);
     await page.waitForSelector('#play:not([disabled])', {timeout: 120000});
@@ -100,11 +117,17 @@ try {
     await page.waitForFunction(() => window.MDModule && document.querySelector('#launcher').hidden);
     await page.evaluate(() => MDTest.advance(1));
     const start = await page.evaluate(() => MDTest.state());
-    assert.equal(start.cheat, mode === 'cheat');
+    assert.equal(start.cheat, mode !== 'normal');
     if (mode === 'normal') {
         for (const command of [30, 31, 32]) {
             assert.equal(await rawCommand(command, 0), 'Unavailable');
         }
+    } else if (mode === 'beam-width') {
+        result.beams = [
+            await captureBeamComparison(12, 'phone', {width: 320, height: 640}),
+            await captureBeamComparison(112, 'pad', {width: 768, height: 1024}),
+        ];
+        for (const beam of result.beams) assert.equal(beam.su33, beam.turret, `${beam.name} beam width`);
     } else {
         for (const [index, name] of scenarios.entries()) await checkScenario(index, name);
         await checkScenario(100, 'pad-center');
