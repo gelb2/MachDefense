@@ -6,6 +6,10 @@
 
 현재 배포판은 [실행 상태](current-status.md), 실제 플레이 규칙은 [게임 기획](game-design.md), 검사 경로는 [검증 계획](validation-plan.md)에서 확인한다. 작업 순서와 보류 항목은 [TODO](usability-todo.md)를 따른다.
 
+## Firebase 네이티브 앱 배포
+
+집 밖에서 iPhone·iPad·Galaxy에 정식판과 치트판을 설치하는 Firebase App Distribution은 도입 계획이다. [공용 배포 정본](https://github.com/gelb2/ProjectGameDev/blob/main/docs/native-app-distribution.md)에서 최초 설정, CLI 업로드 및 설치 검사를 찾는다. iOS는 `MachDefense`과 `MachDefenseCheat`를 서로 다른 앱으로 등록한다. iOS의 `.source` 계열 ID와 Android의 `.restored`·`.validation`을 플랫폼별로 대조한다. 현재 Android 개발 서명 키를 보존한다. [iOS 스킴과 앱 ID](../Apple/iOS/project.yml) · [Android 판본과 앱 ID](../Android/app/build.gradle.kts) · [TODO](usability-todo.md#native-app-distribution)
+
 ## 헬기 추가의 원작 절차 준수 — 2026-11-09
 
 사용자가 확정한 기준은 원작의 파일 준비·최적화, 정의 데이터 생성·읽기, 파츠·로직 조립과 렌더링 절차다. 구현자의 편의나 선호를 근거로 이를 다른 절차로 대체하지 않는다. 공통 함수를 호출하거나 같은 확장자를 사용하는 것만으로 원작 절차를 준수했다고 판단하지 않는다. 사용자 지정 신규 기능은 원작의 생성·조립 절차에 연결하고, 필요한 차이는 원작 근거와 함께 먼저 드러낸다. 원작 유닛의 코드·에셋은 보존한다. 현행 헬기의 파일·최적화·정의·조립·렌더링 및 C++ 로직 전수진단은 [TODO](usability-todo.md)의 후속 과제다.

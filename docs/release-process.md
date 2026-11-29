@@ -4,6 +4,10 @@
 
 문서와 검증 절차만 바꿀 때는 작업 브랜치에서 develop을 거쳐 main에 병합한다. 새로 빌드한 산출물을 운영판과 대조한다. 파일이 모두 같으면 기존 앱 버전·태그·GitHub Release와 운영 PWA를 사용한다. GitHub main에서 바뀐 문서와 링크를 다시 확인한다.
 
+## 네이티브 테스터 배포
+
+Firebase의 정식·치트 앱 등록과 서명은 [정본의 네이티브 배포 항목](canonical.md#firebase-네이티브-앱-배포) 및 [TODO](usability-todo.md#native-app-distribution)를 따른다. Firebase 테스터 배포와 기기의 설치 결과를 각각 기록한다.
+
 ## 제품 릴리스
 
 1. 최신 원격 main·develop을 가져와 사용자 변경과 작업 브랜치의 차이를 확인한다.
