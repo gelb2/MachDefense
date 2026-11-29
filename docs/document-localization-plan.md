@@ -47,4 +47,4 @@ GitHub 방문자가 게임을 이해하고 빌드·설치·플레이하며 개�
 - `docs/editorial/web-tauri-sass-handoff-20261102.md`: Apps/Mags용 주제·사용자 의도·구현·검사 연결.
 - Sass 허브의 `governance/operations/heavymach-web-tauri-handover-2026-11-02.md`: 집필 세션에 전달하는 서신.
 
-HeavyMach의 Tauri 출시 상태·저장 슬롯 수·기여자 기록을 MachDefense의 사실로 옮기지 않는다. MachDefense는 전체 5슬롯 MD1 복원을 쓰며 Tauri 앱은 아직 없다.
+HeavyMach의 Tauri 출시 상태·저장 슬롯 수·기여자 기록을 MachDefense의 사실로 옮기지 않는다. MachDefense의 전체 5슬롯 MD1 복원은 Tauri Mac에서도 동작한다. 운영판과 확인 범위는 [현재 상태](current-status.md)에서 확인한다.

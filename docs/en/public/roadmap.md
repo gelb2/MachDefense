@@ -49,7 +49,7 @@ The shared game tables now use the matching-level values from Lv.1 to Lv.10. Bot
 ## Distribution and platforms
 
 - Local PWA transition, hash, reuse and 95-chunk checks passed. Compare saved progress and runtime resources during production updates as well.
-- Tauri Mac file saves, recovery, automated exit, signatures and bundle-replacement checks passed. Direct menu and Cmd-Q exit checks also passed. Production downloads, real updates and window-close checks remain.
+- Tauri Mac file saves, recovery, automated exit, signatures and bundle-replacement checks passed. Direct menu and Cmd-Q exit checks also passed. The v0.8.6 production download and updater signature were checked. Testing the updater against the installed production app and checking window close remain.
 - Investigate wheel, trackpad, and keyboard movement for the Mac battlefield camera. The wheel currently works only in the production list.
 - Check whether Galaxy USB defaults survive reconnection, wireless debugging, additional Android devices/OS versions, and production signing.
 

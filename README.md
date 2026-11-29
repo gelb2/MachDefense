@@ -138,7 +138,7 @@ HeavyMach1에 넣은 자동조준을 보고 지인이 “아 이거라도 있으
 
 MachDefense의 락온은 원작의 적 배치와 공격력, 적과 아군의 행동을 바꾸지 않으면서 화면을 보고 판단할 기회를 더하려는 구상이다. 기존 크로스파이어의 에셋과 조준·사거리 로직을 사용하며 기존 스킬 버튼도 그대로 작동한다.
 
-10레벨 강화와 INSTALL한 전체 유닛의 생산 목록 스크롤은 구현했다. 원형 구조물과 포탑 밀집 구간의 길찾기, 생산 목록 순서 편집, PWA·Tauri 운영 업데이트 확인은 남은 과제다. [남은 과제](docs/public/roadmap.md) · [기술 구조](docs/public/architecture.md) · [개발 과정](docs/public/development-history.md) · [크레딧](CREDITS.md)
+10레벨 강화와 INSTALL한 전체 유닛의 생산 목록 스크롤은 구현했다. 정식 PWA는 v0.8.5 저장을 유지한 채 v0.8.6으로 갱신하고 오프라인으로 다시 열었다. 원형 구조물과 포탑 밀집 구간의 길찾기, 생산 목록 순서 편집, Tauri Mac 업데이트의 실제 앱 교체 재검사는 남았다. [남은 과제](docs/public/roadmap.md) · [기술 구조](docs/public/architecture.md) · [개발 과정](docs/public/development-history.md) · [크레딧](CREDITS.md)
 
 [현재 구현 상태](docs/public/implementation-status.md) · [문서 목차](docs/public/README.md) · [변경 이력](CHANGELOG.md) · [크레딧](CREDITS.md)
 

@@ -138,7 +138,7 @@ I remember a friend trying HeavyMach1's added auto-aim and saying, “At least t
 
 The idea for MachDefense is to give the player more opportunities to watch and make decisions without changing the original enemy placement, attack power, or allied and enemy behavior. It uses Crossfire's assets, aiming, and range rules. The existing skill button still works as before.
 
-Level-10 upgrades and scrolling through all INSTALLed units in the production list are implemented. Pathfinding around round structures and tightly packed turrets, production-list reordering, and final production update checks for PWA and Tauri Mac remain to be done. [Roadmap](docs/en/public/roadmap.md) · [Architecture](docs/en/public/architecture.md) · [Development history](docs/en/public/development-history.md) · [Credits](CREDITS.en.md)
+Level-10 upgrades and scrolling through all INSTALLed units in the production list are implemented. The regular PWA kept v0.8.5 saves during the v0.8.6 update and reopened offline. Pathfinding around round structures and tightly packed turrets, production-list reordering, and another check that the Tauri Mac updater replaces the installed app remain. [Roadmap](docs/en/public/roadmap.md) · [Architecture](docs/en/public/architecture.md) · [Development history](docs/en/public/development-history.md) · [Credits](CREDITS.en.md)
 
 [Implementation status](docs/en/public/implementation-status.md) · [Documentation](docs/en/public/README.md) · [Changelog](CHANGELOG.en.md) · [Credits](CREDITS.en.md)
 
