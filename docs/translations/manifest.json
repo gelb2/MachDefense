@@ -5,8 +5,8 @@
     {
       "ko": "README.md",
       "en": "README.en.md",
-      "ko_sha256": "99ac357274855620c59a5da4234dd99e45e8709d27ea9955aae59a1d3d42638f",
-      "en_sha256": "b7b0e566504a0b3295e74d753e6f12f37bfa49b50f1c5fca11a688a094a1a1a6",
+      "ko_sha256": "14c812074b9b965019d23f095256549cc14851618433bde2a3090f94aa97fe18",
+      "en_sha256": "b4120302652af6e9965e25072289c9af088233762f8ae44bd46392e640ca7955",
       "review": "2026-11-11 Sass source refresh: matched v0.7 versus later hotfix/platform coverage, unfinished helicopter hold, known test failures, completed writing tasks, current author sources and source-guide links in both languages. 2026-11-22: reviewed the full bilingual trilogy reflection and retained the existing Korean author edit from public main. 2026-11-23: checked both languages of the links to the other developer statements. 2026-11-27: checked v0.8 release and enemy raid wording in both languages. 2026-11-27: checked the v0.8.1 hotfix and download links in both languages. Compared the raid section with the author’s restored-game README and linked the design essay in both languages. Matched the before-and-after gameplay captures and their version labels in both languages. Matched the v0.8.2 release and current download references in both languages. 2026-11-27: matched Crossfire behavior, completion status, and current v0.8.3 references in both languages. 2026-11-28: matched the v0.8.4 source and PWA scope, and checked the updated enemy raid references and damage figures. 2026-11-29: matched the v0.8.6 release updates, download links or beam-width description in both languages. 2026-11-29: added Tauri Mac to the five-slot transfer summary in both languages."
     },
     {
@@ -180,8 +180,8 @@
     {
       "ko": "docs/public/roadmap.md",
       "en": "docs/en/public/roadmap.md",
-      "ko_sha256": "5537bcf7199905a80009f9c27b90e7491c8b38b2c80b57ffa0066482baf7ecad",
-      "en_sha256": "6666ebfef2c4f68aada5e1e7155bd45d146c4b2106e3d6595d9bb72f6e495842",
+      "ko_sha256": "9454ac554b34c464eafd56ea86e1ad79fd443df201825c0a7e8e2a00633fe9dd",
+      "en_sha256": "563e6c232c818790222c61ef99e2ed328a4768de7cd2ee8f568463207d6d3b57",
       "review": "2026-11-11 Sass source refresh: matched v0.7 versus later hotfix/platform coverage, unfinished helicopter hold, known test failures, completed writing tasks, current author sources and source-guide links in both languages. 2026-11-27: matched Crossfire behavior, completion status, and current v0.8.3 references in both languages."
     },
     {

@@ -33,11 +33,19 @@ int main(int argc, char** argv) {
         check(!numeric.integer(0, "Value") && !numeric.integer(1, "Value") && !numeric.number(2, "Value"), "invalid numeric values rejected");
         if (argc != 2) throw std::runtime_error("usage: DataTableTests Resources/Tables");
         const std::filesystem::path root(argv[1]);
-        std::size_t count = 0;
+        const auto raidSchedule = root / "EnemyAirRaidSchedule.tsv";
+        std::size_t catalogCount = 0;
         for (const auto& entry : std::filesystem::directory_iterator(root)) {
-            if (entry.path().extension() == ".tsv") { md::DataTable::load(entry.path()); ++count; }
+            if (entry.path().extension() != ".tsv" || entry.path() == raidSchedule) continue;
+            md::DataTable::load(entry.path());
+            ++catalogCount;
         }
-        check(count == 94, "all 94 unique tables parsed (95 source files; identical MachBuild_Parts alias)");
+        check(catalogCount == 94, "94 catalog tables parsed");
+        const auto schedule = md::DataTable::load(raidSchedule);
+        check(schedule.rowCount() == 70, "70 stages in the enemy air raid schedule");
+        for (int stage = 11; stage <= 80; ++stage) {
+            check(schedule.findRow(std::to_string(stage)).has_value(), "enemy air raid schedule is missing a stage");
+        }
         const auto maps = md::DataTable::load(root / "MapList.tsv");
         check(maps.rowCount() == 80 && maps.value(0, "ImageFile") == "BG_01" && maps.value(79, "ImageFile") == "BG_04", "80 original missions");
         const auto weapons = md::DataTable::load(root / "WeaponInfo.tsv");
@@ -53,7 +61,7 @@ int main(int argc, char** argv) {
         check(builds.integer(first, "Cost") == 60 && builds.integer(first, "Armor") == 11001, "original build/parts binding");
         const auto english = md::DataTable::load(root / "Description_us.tsv");
         check(english.value(english.findRow("NotEnoughCr").value(), "Value") == "Not enough Cr.", "English original description");
-        std::cout << "PASS DataTable: parser boundaries, 94 unique tables (95 sources), 80 missions, weapon/upgrade/build/English values\n";
+        std::cout << "PASS DataTable: parser boundaries, 94 catalog tables, enemy air raid schedule, 80 missions, weapon/upgrade/build/English values\n";
         return 0;
     } catch (const std::exception& error) {
         std::cerr << "FAIL DataTable: " << error.what() << '\n';

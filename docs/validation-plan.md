@@ -6,6 +6,12 @@
 
 모듈 분리·기본 화면 확장·80미션·전체 강화·무장 자동검사는 수행했다. 최신 배포의 플랫폼·빌드별 확인 범위는 [현재 상태](current-status.md), 정식 PWA 검사 순서는 [릴리스 절차](release-process.md#pwa-배포-검사), 미검사 조건은 [현행 TODO](usability-todo.md)에 있다. [v0.5 검사](evidence/v05-release-20261107.md)는 당시 기록이다. 아래 날짜별 순서는 당시 계획이다. 다음 변경에서는 영향을 받는 검사를 선택하고 기존 유효한 결과를 재사용한다.
 
+### 백그라운드·복귀·종료
+
+- Android는 [Activity](../Android/app/src/main/java/com/gelb2/machdefense/GameActivity.kt)의 일시정지·복귀와 오디오 포커스를 에뮬레이터 또는 실기기에서 확인한다.
+- 웹과 PWA는 [웹 호스트](../Distribution/Web/app.js)의 탭 숨김·복귀, 입력 재개와 WebGL 컨텍스트 손실·복구를 [브라우저 회귀 검사](../Web/tests/regression.mjs)로 확인한다.
+- Tauri Mac은 [종료 처리](../Desktop/Tauri/src-tauri/src/main.rs)의 창 닫기·메뉴 종료에서 저장이 끝난 뒤 프로세스가 종료되는지 확인한다. [저장 호스트 검사](../Desktop/Tauri/tests/storage-host.mjs)는 웹뷰와 저장 요청을 대조한다. 실제 앱 닫기와 운영 업데이트 설치 결과는 [로드맵](public/roadmap.md)에 기록한다.
+
 ## 당시 순서 — 2026-11-05 모듈화
 
 **원작·포팅판 대조 수정 → 수정본 검증·기준 커밋 → 모듈 분리 → 분리 전후 전체 검사**를 같은 모듈화 브랜치에서 진행한다. [모듈화 전후 치트앱 검증 계획](module-validation-plan.md)에 조건·기대값·판정·기존 검사 재사용·추가 검사·성능·일반 앱 확인을 정리했다. 아래 11월 4일 단계와 이 절은 모듈화 당시의 순서다.
