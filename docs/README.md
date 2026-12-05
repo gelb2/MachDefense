@@ -1,5 +1,7 @@
 # 문서 목차
 
+처음에는 [현재 상태](current-status.md) → [정본·우선순위](canonical.md) → [TODO](usability-todo.md)를 읽는다. 구현 작업에는 [문서와 코드 대조](code-document-map.md)를 사용한다. [최근 문서 감사](evidence/project-hygiene-20261106.md).
+
 - [canonical](canonical.md)
 - [coordinate-policy](coordinate-policy.md)
 - [current-status](current-status.md)
@@ -26,3 +28,5 @@
 
 - [공용 모듈 진단과 플랫폼 확장 계획](module-audit-20261105.md)
 - [모듈화 전후 치트앱 검증 계획](module-validation-plan.md)
+
+- [Android 개발 준비 점검](android-readiness-20261106.md)
