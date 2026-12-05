@@ -8,7 +8,7 @@ MachDefense 후보는 다음 세 파일이다. 최초 호환 실행 기준은 1.
 - Mach Defense 1.0.5 — kr.indieapps.MachDefense.
 - Heavy MACH: Defense 1.0.3 — com.wemadeent.HeavyMachDefence.
 
-모두 패키지에서 iPhone/iPad 지원으로 표시됐다. 실행 바이너리의 cryptid는 세 판본 모두 0이다. 1.0.5에는 ARMv6·ARMv7이 있으며 현재 호환 실행기는 ARMv7을 실행한다. 기존 두 판본은 미션 70개, 위메이드판은 80개다. 공통 에셋·음원·표와 변경 수치는 비교 근거에 정리했다. 전체 게임 함수의 동등성 검사는 남아 있다. 원본은 `/Users/sokol/Documents/Codex/Originals/HeavyMach/heavy-mach-archive_202406`에 있다. 다른 Mac에서는 별도 원본 경로를 로컬 설정에 지정한다.
+모두 패키지에서 iPhone/iPad 지원으로 표시됐다. 실행 바이너리의 cryptid는 세 판본 모두 0이다. 1.0.5에는 ARMv6·ARMv7이 있으며 현재 호환 실행기는 ARMv7을 실행한다. 기존 두 판본은 미션 70개, 위메이드판은 80개다. 공통 에셋·음원·표와 변경 수치는 비교 근거에 정리했다. 전체 게임 함수의 동등성 검사는 남아 있다. 원본은 허브의 Git 제외 폴더 `/Users/sokol/Git/ProjectGameDev-Hub/Originals/HeavyMach/heavy-mach-archive_202406`에 있다. 다른 Mac에서는 별도 원본 경로를 로컬 설정에 지정한다.
 
 원본 IPA·추출 실행 바이너리는 이 저장소로 복사하지 않는다. 업로드·첨부·원격 분석·LFS·릴리스 자산에 넣지 않는다. 분석 도구가 로컬 서비스인지 먼저 확인한다. 변환한 에셋은 별도 Resources에 준비하며 원본 파일·변환 방식·SHA를 남긴다. 최종 소스 재구현 앱은 IPA를 빌드 입력으로 사용하지 않는다. 현재 요청한 호환 비교 앱은 로컬 설정에 명시한 외부 IPA의 SHA-256을 확인해 외부 빌드 폴더의 앱에 넣는다. 이 앱과 패키지도 외부로 업로드하지 않는다.
 
