@@ -39,6 +39,7 @@
 - [weapon-validation-procedure](weapon-validation-procedure.md)
 
 - [포팅판·소스판 동일 조건 대조](evidence/port-source-parity-20261104.md)
+- [전수조사 — 2026-12-05](project-audit-20261205.md): 로컬 잔여물 정리, 빌드·검사, 미병합 브랜치 처리 계획
 
 - [공용 모듈 진단과 플랫폼 확장 계획](module-audit-20261105.md)
 - [모듈화 전후 치트앱 검증 계획](module-validation-plan.md)
