@@ -1336,7 +1336,7 @@ Info.plist·프로젝트 생성 설정·ViewController를 두 세로 방향으�
 |---|---|
 | 최초 사용자 구상 | [개발자 인터뷰](editorial/developer-interview-20261106.md), [GitHub 원고 초안](editorial/github-manuscripts-20261106.md), [공개 문서 기획](editorial/github-publication-plan-20261106.md) |
 | 후속 요구 | 이 절의 기존 체크 항목, [게임 기획](game-design.md#락온-처치--2026-11-07-기획), [공개 문서 정정 기록](evidence/document-hygiene-20261107.md) |
-| 공개 상태 | [README](../README.md), [추가 기능과 기획](public/features.md#개발-예정인-락온), [남은 과제](public/roadmap.md) 및 각 영문판 |
+| 공개 상태 | [README](../README.md), [추가 기능과 기획](public/features.md#크로스파이어-자동-락온), [남은 과제](public/roadmap.md) 및 각 영문판 |
 | 관련 공중유닛 과제 | [공중유닛 계획](research/aircraft-plan-20261107.md), [아군 헬기 후속 목록](evidence/aircraft-allied-20261108.md), [무장 대조](evidence/aircraft-modular-20261107.md), [현재 상태](current-status.md), [인계](../HANDOVER-CURRENT.md)에서 헬기의 참여 계획을 찾았다. 헬기 작업 전체 보류 기록을 따른다. |
 | 현행 발사 경로 | [전투 코드](../Sources/Core/Simulation/WorldCombat.cpp)의 기존 크로스파이어 발사 조건에 메크와 비행 전술 기체가 포함된다. 자동으로 표적을 표시하고 탭한 표적에 발사하는 새 기능은 설계 과제로 남아 있다. |
 
